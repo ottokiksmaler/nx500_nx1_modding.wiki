@@ -24,14 +24,16 @@ manual     also sets these parameters: 0xf5=0, 0xf1=0, 0x115=0, 0x1fb=0,
 0xf2 = mf assist [0=0ff, 1=enlarge x5, 2=enlarge x8]
 
 upon recording startup (press rec button), the following parameters are set:
-0xe3 =3
-0x201 =1
-0xf1 =1
-0x10d =0
+0xe3 =3 af mode photo eCAP_INFO_CAP_AF_MODE
+0x201 =1 eCAP_INFO_MOV_AF_MODE
+0xf1 =1 eCAP_INFO_TOUCH_AF
+0x10d =0 = eCAP_INFO_MOV_FADER
 0x1f1 =7
-0xe4 =1
-0x115 =0
-0xd2 =0
+0xe4 =1     no log for this one 
+0x115 =0 no log for this one
+0x110 =  no log for this one
+0xd1 = no log for this one
+0xd2 =0 no log for this one
 0xc9 =0f
 0x1d4 =0
 0xf6 =0
