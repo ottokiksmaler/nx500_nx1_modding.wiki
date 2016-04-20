@@ -1,3 +1,4 @@
+@
 0x0d1 = iso [0=auto, 1=100, 6=3200, 7=6400, 8=12800, 9=25600]
 0x0e3 = eCAP_INFO_CAP_AF_MODE
 0x0f1 = eCAP_INFO_TOUCH_AF
@@ -14,3 +15,4 @@
 0x216 = raw compression [0=lossless, 1=normal]
 0x7d1 = UI_Mm_Camcorder_Attr_Hdmi_Connect(int)
 0x800 = timer [0 = off]
+@
