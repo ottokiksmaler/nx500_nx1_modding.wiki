@@ -7,7 +7,7 @@
     0x10d = eCAP_INFO_MOV_FADER
     0x10e = voice
     0x10f = wind cut
-    0x110 = iso step [0=1/3 step, 1=1 step]
+    0x110 = iso ID                   iso step [0=1/3 step, 1=1 step]
     0x12a = oled color [0=off, 1=on]
     0x113 = high iso NR [0-3]
     0x114 = long exposure NR [0,1]
