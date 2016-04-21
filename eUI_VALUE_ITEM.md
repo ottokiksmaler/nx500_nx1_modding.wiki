@@ -1,5 +1,5 @@
 
-    0x0d1 = iso [0=auto, 1=100, 6=3200, 7=6400, 8=12800, 9=25600]@
+    0x0d1 = iso [0=auto, 1=100, 6=3200, 7=6400, 8=12800, 9=25600]
     0x0e3 = eCAP_INFO_CAP_AF_MODE
     0x0f1 = eCAP_INFO_TOUCH_AF
     0x108 = color space adobe=1, sRGB=0
