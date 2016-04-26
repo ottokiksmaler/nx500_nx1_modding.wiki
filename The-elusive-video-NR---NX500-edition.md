@@ -6,5 +6,5 @@ At this time I am fairly sure that video NR has nothing to do with photo NR, for
 
 In any case, there was a suggestion on dpreview that I should share the point at which I am in my digging to enable others to maybe help with the hunting, so I decided to post the hypotheses under which I am now operating.
 
-What I am trying to do is to identify which preference being sent to the T-Kernel is responsible with activating video NR.
+What I am trying to do is to identify which preference being sent to the T-Kernel are responsible with activating video NR.
 
