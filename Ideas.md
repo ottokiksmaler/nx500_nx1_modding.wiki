@@ -1,3 +1,4 @@
 * explore how does st app call functions in di-camera-app
 * verify if di-camera-app is PIE executable
 * verify if di-camera-app exports are dynamic --export-dynamic option to the linker (-rdynamic on the compiler driver gcc)
+* consider compiling this: http://rtfc.org.uk/cliapi.html
